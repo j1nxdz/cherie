@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dear Éteri</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="postal">
+    <!-- ADORNOS PNG ... -->
+    <img src="imagenes/encaje.PNG" alt="" class="decoracion encaje" />
+    <img src="imagenes/lirios.PNG" alt="" class="decoracion lirios" />
+    <img src="imagenes/adorno.PNG" alt="" class="decoracion adorno" />
+
+    <!-- LADO IZQUIERDO -->
+    <section class="lado-izq">
+      <div class="bloque-sello">
+        <button type="button" class="btn-click" id="btn-izq">click here</button>
+
+        <div class="sello">
+          <!-- FOTO 1 (estampilla vertical) -->
+          <img src="imagenes/foto-sello.jpg" alt="Foto especial" />
+        </div>
+      </div>
+
+      <!-- FRASE VERTICAL -->
+      <p class="frase-vertical">
+        Sometimes the prettiest flowers<br />
+        have the meanest personalities
+      </p>
+    </section>
+
+    <!-- LADO DERECHO -->
+    <section class="lado-der">
+      <div class="bloque-recuadro">
+        <div class="marco-redondeado">
+          <!-- FOTO 2 (recuadro redondeado horizontal) -->
+          <img src="imagenes/foto-recuadro.jpg" alt="Recuerdo" />
+        </div>
+
+        <button type="button" class="btn-click" id="btn-der">click here</button>
+      </div>
+
+      <!-- NOMBRE PRINCIPAL -->
+      <h1 class="titulo-dear">Dear Éteri</h1>
+    </section>
+  </main>
+
+  <!-- VENTANA 1: se abre con el 'click here' izquierdo -->
+  <div class="modal" id="modal-recuerdo" aria-hidden="true">
+    <div class="modal-caja">
+      <button type="button" class="btn-cerrar" data-cerrar>&times;</button>
+      <h2>Un pequeño detalle</h2>
+      <p>
+        Lirios y tulipanes, hechos a mano porque sé que no te gusta que se destroce la naturaleza, de color rosa porque se asocia con la ternura, calma y cercanía.
+      </p>
+    </div>
+  </div>
+
+  <!-- VENTANA 2: se abre con el 'click here' derecho -->
+  <div class="modal" id="modal-carta" aria-hidden="true">
+    <div class="modal-caja carta">
+      <button type="button" class="btn-cerrar" data-cerrar>&times;</button>
+      <p class="saludo-carta">Dear Éteri,</p>
+      <p class="cuerpo-carta">
+        Mi Éti, sabes que no soy el mejor con las palabras, pero aquí estoy, haciendo una página web para escribirte lo que siento, me haces sentir muchas cosas bonitas, calma, felicidad, pertenencia, el estar junto a ti es de las mejores cosas que me han pasado, te agradezco el permitirme estar aquí a tu lado, a veces me pregunto que me hiciste para enamorarme tanto, y luego lo recuerdo, me escuchaste, me dejaste hablarte de tantas cosas sin interrumpir, mostraste interes genuino en lo que hablaba, sé que no estoy haciendo sentido alguno en este momento, así que solo me queda preguntar: Éteri Aurisséi Faeltharyn
+      </p>
+      <p class="pregunta">¿Me darías el honor de ser tu novio?</p>
+
+      <div class="botones-respuesta">
+        <button type="button" class="btn-opcion si" id="btn-si">Sí</button>
+        <button type="button" class="btn-opcion no" id="btn-no">No</button>
+      </div>
+
+      <p class="mensaje-final" id="mensaje-final"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
